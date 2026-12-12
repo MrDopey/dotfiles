@@ -3,7 +3,8 @@ export ZOOM_TOKEN=
 
 export DEV_CONTAINER_USER_ID=$(id -u)
 export DEV_CONTAINER_GROUP_ID=$(id -g)
-export AGENT HOME=~/sandbox/dot-agent/
+export AGENT_HOME=~/sandbox/dot-agent/
+export RADIANCE_API_KEY=
 
 # export LOGSEQ_DEV_NOTES_DIR=/mnt/c/Sandbox/
 # export LOGSEQ_DEV_NOTES_DIR=~/sandbox/
@@ -19,7 +20,7 @@ export CLOUDFLARE_ACCOUNT_ID=
 
 export GEMINI_API_KEY=
 # https://generativelanguage.googleapis.com/v1beta
-# model id: gemini-2-5-flash-lite
+# model id: gemini-3-6-flash-lite
 # expires: can't set
 
 export GROQ_API_KEY=
@@ -52,3 +53,4 @@ export OPENROUTER_API_KEY=
 # or explicit model with free tag
 # openrouter/nvidia/nemotron-nano-9b-v2:free
 # expires: 
+
