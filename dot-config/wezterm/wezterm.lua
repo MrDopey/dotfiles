@@ -107,6 +107,16 @@ local other_keys = {
 		mods = everythingMod,
 		action = wezterm.action.SplitVertical({ domain = "CurrentPaneDomain" }),
 	},
+	{
+		key = "PageUp",
+		mods = "NONE",
+		action = wezterm.action.ScrollByPage(-0.5),
+	},
+	{
+		key = "PageDown",
+		mods = "NONE",
+		action = wezterm.action.ScrollByPage(0.5),
+	},
 }
 
 config.keys = TableConcat(extraKeys, other_keys)
