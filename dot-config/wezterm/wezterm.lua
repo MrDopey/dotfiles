@@ -91,6 +91,19 @@ if wezterm.target_triple:find("darwin") or wezterm.target_triple:find("linux") t
 	})
 end
 
+local function page_key(key, pages)
+	return wezterm.action_callback(function(window, pane)
+		local process = pane:get_foreground_process_name()
+		local name = process and process:match("([^/\\]+)$")
+		-- Only take the key at a local shell prompt; unknown and remote processes get it.
+		if not pane:is_alt_screen_active() and (name == "bash" or name == "zsh" or name == "fish") then
+			window:perform_action(wezterm.action.ScrollByPage(pages), pane)
+		else
+			window:perform_action(wezterm.action.SendKey({ key = key }), pane)
+		end
+	end)
+end
+
 local other_keys = {
 	{
 		key = "w",
@@ -110,12 +123,12 @@ local other_keys = {
 	{
 		key = "PageUp",
 		mods = "NONE",
-		action = wezterm.action.ScrollByPage(-0.5),
+		action = page_key("PageUp", -0.5),
 	},
 	{
 		key = "PageDown",
 		mods = "NONE",
-		action = wezterm.action.ScrollByPage(0.5),
+		action = page_key("PageDown", 0.5),
 	},
 }
 
