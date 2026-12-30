@@ -1,0 +1,22 @@
+[bootstrap.apt.sources.docker]
+uris = "https://download.docker.com/linux/debian"
+suites = "trixie"
+components = "stable"
+architectures = "amd64"
+key = "https://download.docker.com/linux/debian/gpg"
+fingerprint = "9DC8 5822 9FC7 DD38 854A E2D8 8D81 803C 0EBF CD88"
+
+[bootstrap.packages]
+"apt:docker-ce"             = "latest"
+"apt:docker-ce-cli"         = "latest"
+"apt:containerd.io"         = "latest"
+"apt:docker-buildx-plugin"  = "latest"
+"apt:docker-compose-plugin" = "latest"
+
+[tasks."docker:configure"]
+description = "Configure Docker group permissions and enable service"
+run = """
+sudo groupadd -f docker
+sudo usermod -a -G docker "$USER"
+sudo systemctl enable --now docker
+"""

@@ -5,17 +5,19 @@ herdr = "latest"
 neovim = "latest"
 opencode = "latest"
 pi = "latest"
-
+tree-sitter = "latest"
 
 [bootstrap.packages]
-"apt:curl" = "latest"
-"apt:git-delta" = "latest"
-"apt:git" = "latest"
-"apt:gpg" = "latest"
-"apt:openssh-server" = "latest"
-"apt:stow" = "latest"
-"apt:zsh" = "latest"
-
+"apt:curl"				= "latest"
+"apt:fd-find"			= "latest"
+"apt:git-delta"			= "latest"
+"apt:git"				= "latest"
+"apt:gpg"				= "latest"
+"apt:jq"				= "latest"
+"apt:openssh-server"	= "latest"
+"apt:ripgrep"			= "latest"
+"apt:stow"				= "latest"
+"apt:zsh"				= "latest"
 
 [bootstrap.hooks]
 post-packages = '''

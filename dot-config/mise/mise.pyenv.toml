@@ -1,0 +1,20 @@
+# https://github.com/pyenv/pyenv/wiki#suggested-build-environment
+
+[bootstrap.packages]
+"apt:make"             = "latest"
+"apt:build-essential"  = "latest"
+"apt:libssl-dev"       = "latest"
+"apt:zlib1g-dev"       = "latest"
+"apt:libbz2-dev"       = "latest"
+"apt:libreadline-dev"  = "latest"
+"apt:libsqlite3-dev"   = "latest"
+"apt:curl"             = "latest"
+"apt:git"              = "latest"
+"apt:libncursesw5-dev" = "latest"
+"apt:xz-utils"         = "latest"
+"apt:tk-dev"           = "latest"
+"apt:libxml2-dev"      = "latest"
+"apt:libxmlsec1-dev"   = "latest"
+"apt:libffi-dev"       = "latest"
+"apt:liblzma-dev"      = "latest"
+"apt:libzstd-dev"      = "latest"

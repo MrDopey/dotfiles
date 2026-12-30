@@ -1,0 +1,2 @@
+# https://mise.jdx.dev/configuration/environments.html#setting-mise-env-in-miserc-toml
+env = ["pyenv"]
