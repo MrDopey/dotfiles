@@ -1,0 +1,27 @@
+[tools]
+github-cli = "latest"
+herdr = "latest"
+neovim = "latest"
+
+
+[bootstrap.packages]
+"apt:curl" = "latest"
+"apt:git-delta" = "latest"
+"apt:git" = "latest"
+"apt:gpg" = "latest"
+"apt:openssh-server" = "latest"
+"apt:stow" = "latest"
+"apt:zsh" = "latest"
+
+
+[bootstrap.hooks]
+post-packages = '''
+#!/bin/bash
+set -e
+
+# Configure nginx
+systemctl enable --now ssh
+
+# Setup gh and credential helper
+gh auth setup-git
+'''
