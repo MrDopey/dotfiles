@@ -1,0 +1,19 @@
+[user]
+	name = Mr Dopey
+	email = beforewards@gmail.com
+
+; [include]
+;	path = config-dopey-private
+
+[commit]
+	gpgsign = false
+
+[tag]
+	gpgsign = false
+
+[credential "https://github.com"]
+	helper = 
+	helper = !/root/.local/share/mise/installs/github-cli/latest/.mise-bins/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/root/.local/share/mise/installs/github-cli/latest/.mise-bins/gh auth git-credential

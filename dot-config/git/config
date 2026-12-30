@@ -28,6 +28,8 @@
 
 [includeIf "hasconfig:remote.*.url:git@dopey:MrDopey/**"]
 	path = config-dopey
+[includeIf "hasconfig:remote.*.url:https://github.com/MrDopey/**"]
+	path = config-devbox
 
 [include]
 	path = config-landmark
@@ -46,4 +48,3 @@
 ; 
 ; [tag]
 ; 	gpgsign = true
-
