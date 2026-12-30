@@ -123,4 +123,10 @@ else
     # tmux create or attach to a session with the same name as the current directory
     alias tmux-session-dir='tmux new-session -A -s "$(basename $PWD)"'
 fi
-. "$HOME/.cargo/env"
+if [ -f "$HOME/.cargo/env" ]; then
+    . "$HOME/.cargo/env"
+fi
+
+if command -v mise >/dev/null 2>&1; then
+    eval "$(mise activate bash)"
+fi 
