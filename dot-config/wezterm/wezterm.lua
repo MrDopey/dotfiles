@@ -35,6 +35,8 @@ config.quick_select_patterns = {
 	[[(?<=To resume this session: )pi(?: --\S+ \S+)*]],
 	-- codex resume 01a0c7e2-4908-7651-9202-e1347
 	"codex resume [0-9a-f-]+",
+	-- opencode -s ses_d3885f6caffebjKd73JuofRgue
+	"opencode -s ses_[\\w]+",
 	-- git remote
 	"git@(?:\\w+:).+\\.git",
 	-- hyperlinks
