@@ -1,7 +1,10 @@
 [tools]
+claude-code = "latest"
 github-cli = "latest"
 herdr = "latest"
 neovim = "latest"
+opencode = "latest"
+pi = "latest"
 
 
 [bootstrap.packages]
