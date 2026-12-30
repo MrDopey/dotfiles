@@ -1,6 +1,6 @@
 onboarding = false
 [terminal]
-default_shell = "bash"
+default_shell = "zsh"
 
 [keys]
 prefix = "ctrl+alt+a"
