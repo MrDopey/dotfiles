@@ -171,6 +171,10 @@ function container_enter() {
 }
 
 
+if command -v mise >/dev/null 2>&1; then
+    eval "$(mise activate zsh)"
+fi 
+
 # Auto-activate venv in new tmux panes
 if [[ -n "$TMUX" ]] && [[ -z "$VIRTUAL_ENV" ]]; then
     if [[ -f "./.venv/bin/activate" ]]; then
