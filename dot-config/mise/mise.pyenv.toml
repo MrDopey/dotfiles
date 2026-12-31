@@ -18,3 +18,4 @@
 "apt:libffi-dev"       = "latest"
 "apt:liblzma-dev"      = "latest"
 "apt:libzstd-dev"      = "latest"
+"apt:pyenv"            = "latest"
