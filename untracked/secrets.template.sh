@@ -16,6 +16,7 @@ export CLOUDFLARE_ACCOUNT_ID=
 # https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run
 # model id: @cf/moonshotai/kimi-k2.6
 # all model list: https://developers.cloudflare.com/workers-ai/models/
+# Blacklist of models that require a paid plan: https://developers.cloudflare.com/workers-ai/platform/pricing/
 # expires: 
 
 export GEMINI_API_KEY=
