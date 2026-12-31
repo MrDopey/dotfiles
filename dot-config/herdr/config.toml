@@ -21,3 +21,5 @@ rows = [
   ["tab", "agent", "terminal_title_stripped"],
 ]
 
+[ui.sound]
+enabled = false
